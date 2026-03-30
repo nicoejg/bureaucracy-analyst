@@ -1,0 +1,13 @@
+[project]
+name = "bureaucracy-analyst"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.2.0",
+    "pydantic-ai-slim[mistral]>=1.73.0",
+    "surrealdb[pydantic]>=1.0.8",
+    "tokenizers>=0.22.2",
+    "transformers>=5.4.0",
+]

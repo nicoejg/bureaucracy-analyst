@@ -1,0 +1,726 @@
+{
+    "laws": [
+        {
+            "entity_type": "Law",
+            "id": "GastG",
+            "full_name": "Gaststättengesetz in der Fassung der Bekanntmachung vom 20. November 1998 (BGBl. I S. 3418)",
+            "level": "federal",
+            "jurisdiction": "Germany",
+            "relevant_articles": [
+                "§1",
+                "§2",
+                "§3",
+                "§4",
+                "§5",
+                "§6",
+                "§8",
+                "§9",
+                "§10",
+                "§11",
+                "§12",
+                "§14",
+                "§15",
+                "§18",
+                "§20",
+                "§21",
+                "§22",
+                "§24",
+                "§25",
+                "§26",
+                "§28",
+                "§30",
+                "§31",
+                "§32",
+                "§34"
+            ]
+        },
+        {
+            "entity_type": "Law",
+            "id": "EC_852_2004",
+            "full_name": "Verordnung (EG) Nr. 852/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 über Lebensmittelhygiene",
+            "level": "EU",
+            "jurisdiction": "EU",
+            "relevant_articles": []
+        },
+        {
+            "entity_type": "Law",
+            "id": "BImSchG",
+            "full_name": "Bundes-Immissionsschutzgesetz",
+            "level": "federal",
+            "jurisdiction": "Germany",
+            "relevant_articles": []
+        },
+        {
+            "entity_type": "Law",
+            "id": "JuSchG",
+            "full_name": "Jugendarbeitsschutzgesetz",
+            "level": "federal",
+            "jurisdiction": "Germany",
+            "relevant_articles": [
+                "§26"
+            ]
+        }
+    ],
+    "obligations": [
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§2_Abs1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§2 Abs.1",
+            "description": "Der Betreiber eines Gaststättengewerbes muss eine Erlaubnis beantragen und erhalten, bevor er den Betrieb aufnimmt.",
+            "obligation_type": "permit",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.1 GastG",
+            "original_intent": "Sichert die Kontrolle über die Zuverlässigkeit des Betreibers und die Eignung der Räumlichkeiten, um öffentliche Sicherheit und Ordnung zu gewährleisten.",
+            "verbatim_trigger": "Wer ein Gaststättengewerbe betreiben will, bedarf der Erlaubnis.",
+            "notes": "Ausnahmen für bestimmte Betriebe sind in §2 Abs.2 geregelt."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§3_Abs1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§3 Abs.1",
+            "description": "Die Erlaubnis muss für eine bestimmte Betriebsart und bestimmte Räume erteilt werden, und die Betriebsart ist in der Erlaubnisurkunde zu bezeichnen.",
+            "obligation_type": "document",
+            "actor_type": "authority",
+            "receiving_authority": null,
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": null,
+            "original_intent": "Gewährleistet Klarheit über den Umfang der erlaubten Tätigkeit und verhindert missbräuchliche Nutzung der Erlaubnis.",
+            "verbatim_trigger": "Die Erlaubnis ist für eine bestimmte Betriebsart und für bestimmte Räume zu erteilen.",
+            "notes": "Die Betriebsart bestimmt sich nach der Art und Weise der Betriebsgestaltung."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§4_Abs1_Nr4__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§4 Abs.1 Nr.4",
+            "description": "Der Antragsteller muss durch eine Bescheinigung einer Industrie- und Handelskammer nachweisen, dass er oder sein Stellvertreter über die Grundzüge der notwendigen lebensmittelrechtlichen Kenntnisse unterrichtet worden ist.",
+            "obligation_type": "document",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Versagung der Erlaubnis nach §4 Abs.1 Nr.4 GastG",
+            "original_intent": "Schützt die öffentliche Gesundheit, indem sichergestellt wird, dass Betreiber über grundlegende lebensmittelrechtliche Kenntnisse verfügen.",
+            "verbatim_trigger": "der Antragsteller nicht durch eine Bescheinigung einer Industrie- und Handelskammer nachweist, daß er oder sein Stellvertreter (§ 9) über die Grundzüge der für den in Aussicht genommenen Betrieb notwendigen lebensmittelrechtlichen Kenntnisse unterrichtet worden ist...",
+            "notes": "Die Bescheinigung ist Voraussetzung für die Erteilung der Erlaubnis."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§4_Abs2__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§4 Abs.2",
+            "description": "Bei juristischen Personen oder nichtrechtsfähigen Vereinen muss die Berufung einer neuen vertretungsberechtigten Person unverzüglich der Erlaubnisbehörde angezeigt werden.",
+            "obligation_type": "notify",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "per_event",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": null,
+            "original_intent": "Sichert die Transparenz über die verantwortlichen Personen im Betrieb und ermöglicht die Überprüfung ihrer Zuverlässigkeit.",
+            "verbatim_trigger": "ist dies unverzüglich der Erlaubnisbehörde anzuzeigen.",
+            "notes": null
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§5_Abs1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§5 Abs.1",
+            "description": "Der Gewerbetreibende muss Auflagen zum Schutz der Gäste, Beschäftigten oder der Allgemeinheit erfüllen, die von der Erlaubnisbehörde erteilt werden.",
+            "obligation_type": "other",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "continuous",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.2 GastG",
+            "original_intent": "Schützt Gäste, Beschäftigte und die Allgemeinheit vor Gefahren und Belästigungen, die vom Betrieb ausgehen können.",
+            "verbatim_trigger": "Gewerbetreibenden, die einer Erlaubnis bedürfen, können jederzeit Auflagen... erteilt werden.",
+            "notes": "Auflagen können jederzeit erteilt werden und sind verbindlich."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§6_Satz1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§6 Satz 1",
+            "description": "Der Betreiber muss auf Verlangen alkoholfreie Getränke zum Verzehr an Ort und Stelle verabreichen, wenn der Ausschank alkoholischer Getränke gestattet ist.",
+            "obligation_type": "other",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": null,
+            "frequency": "continuous",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.2 Nr.1 GastG",
+            "original_intent": "Fördert den verantwortungsvollen Umgang mit Alkohol und bietet Gästen alkoholfreie Alternativen an.",
+            "verbatim_trigger": "sind auf Verlangen auch alkoholfreie Getränke zum Verzehr an Ort und Stelle zu verabreichen.",
+            "notes": "Mindestens ein alkoholfreies Getränk muss nicht teurer sein als das billigste alkoholische Getränk."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§6_Satz2__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§6 Satz 2",
+            "description": "Der Betreiber muss mindestens ein alkoholfreies Getränk nicht teurer anbieten als das billigste alkoholische Getränk.",
+            "obligation_type": "other",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": null,
+            "frequency": "continuous",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.2 Nr.1 GastG",
+            "original_intent": "Fördert den verantwortungsvollen Konsum alkoholfreier Getränke und verhindert die Diskriminierung von Gästen, die keinen Alkohol konsumieren möchten.",
+            "verbatim_trigger": "Davon ist mindestens ein alkoholfreies Getränk nicht teurer zu verabreichen als das billigste alkoholische Getränk.",
+            "notes": "Der Preisvergleich erfolgt auf der Grundlage des hochgerechneten Preises für einen Liter der betreffenden Getränke."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§8__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§8",
+            "description": "Der Betreiber muss den Betrieb innerhalb eines Jahres nach Erteilung der Erlaubnis beginnen, andernfalls erlischt die Erlaubnis.",
+            "obligation_type": "other",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": null,
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Erlöschen der Erlaubnis nach §8 GastG",
+            "original_intent": "Verhindert das Horten von Erlaubnissen und stellt sicher, dass die Erlaubnis nur für aktive Betriebe genutzt wird.",
+            "verbatim_trigger": "Die Erlaubnis erlischt, wenn der Inhaber den Betrieb nicht innerhalb eines Jahres nach Erteilung der Erlaubnis begonnen... hat.",
+            "notes": "Die Frist kann verlängert werden, wenn ein wichtiger Grund vorliegt."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§9_Satz1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§9 Satz 1",
+            "description": "Wer ein erlaubnisbedürftiges Gaststättengewerbe durch einen Stellvertreter betreiben will, muss eine Stellvertretungserlaubnis beantragen und erhalten.",
+            "obligation_type": "permit",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.4 GastG",
+            "original_intent": "Sichert die Kontrolle über die Zuverlässigkeit des Stellvertreters und verhindert den Missbrauch der Stellvertretung.",
+            "verbatim_trigger": "Wer ein erlaubnisbedürftiges Gaststättengewerbe durch einen Stellvertreter betreiben will, bedarf einer Stellvertretungserlaubnis;",
+            "notes": "Die Erlaubnis wird dem Erlaubnisinhaber für einen bestimmten Stellvertreter erteilt."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§9_Satz3__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§9 Satz 3",
+            "description": "Der Betreiber muss der Erlaubnisbehörde unverzüglich anzeigen, wenn das Gewerbe nicht mehr durch den Stellvertreter betrieben wird.",
+            "obligation_type": "notify",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "per_event",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.5 GastG",
+            "original_intent": "Sichert die Transparenz über die verantwortlichen Personen im Betrieb und ermöglicht die Überprüfung ihrer Zuverlässigkeit.",
+            "verbatim_trigger": "Wird das Gewerbe nicht mehr durch den Stellvertreter betrieben, so ist dies unverzüglich der Erlaubnisbehörde anzuzeigen.",
+            "notes": null
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§10_Satz3__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§10 Satz 3",
+            "description": "Nach dem Tode des Erlaubnisinhabers müssen Ehegatten, Lebenspartner, minderjährige Erben, Nachlassverwalter, Nachlasspfleger oder Testamentsvollstrecker der Erlaubnisbehörde unverzüglich anzeigen, wenn sie den Betrieb weiterführen wollen.",
+            "obligation_type": "notify",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "per_event",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.5 GastG",
+            "original_intent": "Sichert die Transparenz über die verantwortlichen Personen im Betrieb und ermöglicht die Überprüfung ihrer Zuverlässigkeit.",
+            "verbatim_trigger": "Die in den Sätzen 1 und 2 bezeichneten Personen haben der Erlaubnisbehörde unverzüglich Anzeige zu erstatten, wenn sie den Betrieb weiterführen wollen.",
+            "notes": "Die Anzeige ist Voraussetzung für die Weiterführung des Betriebs."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§10_Satz1_2__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§10 Satz 1 und 2",
+            "description": "Nach dem Tode des Erlaubnisinhabers müssen die in §10 Satz 1 und 2 genannten Personen innerhalb von sechs Monaten den Nachweis nach §4 Abs.1 Nr.4 (lebensmittelrechtliche Kenntnisse) erbringen.",
+            "obligation_type": "document",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Widerruf der Erlaubnis nach §15 Abs.3 Nr.7 GastG",
+            "original_intent": "Schützt die öffentliche Gesundheit, indem sichergestellt wird, dass auch nach einem Wechsel der Betriebsverantwortlichen grundlegende lebensmittelrechtliche Kenntnisse vorliegen.",
+            "verbatim_trigger": "Die in den Sätzen 1 und 2 bezeichneten Personen haben... den Nachweis nach § 4 Abs. 1 Nr. 4 zu erbringen.",
+            "notes": "Die Frist beginnt mit der Weiterführung des Betriebs."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§22_Abs1__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§22 Abs.1",
+            "description": "Der Betreiber, sein Stellvertreter oder die mit der Leitung des Betriebs beauftragten Personen müssen den zuständigen Behörden die für die Durchführung des Gesetzes erforderlichen Auskünfte erteilen.",
+            "obligation_type": "report",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "zuständige Behörde",
+            "frequency": "per_event",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.11 GastG",
+            "original_intent": "Ermöglicht die effektive Überwachung des Betriebs und die Durchsetzung der gesetzlichen Anforderungen.",
+            "verbatim_trigger": "haben den zuständigen Behörden die für die Durchführung dieses Gesetzes... erforderlichen Auskünfte zu erteilen.",
+            "notes": null
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§22_Abs2__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§22 Abs.2",
+            "description": "Der Betreiber muss den zuständigen Behörden den Zutritt zu Grundstücken und Geschäftsräumen, die Vornahme von Prüfungen und Besichtigungen sowie die Einsicht in geschäftliche Unterlagen gestatten.",
+            "obligation_type": "inspect",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "zuständige Behörde",
+            "frequency": "continuous",
+            "requires_physical_presence": true,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Ordnungswidrigkeit nach §28 Abs.1 Nr.11 GastG",
+            "original_intent": "Ermöglicht die effektive Überwachung des Betriebs und die Durchsetzung der gesetzlichen Anforderungen.",
+            "verbatim_trigger": "Die von der zuständigen Behörde... beauftragten Personen sind befugt, Grundstücke und Geschäftsräume des Auskunftspflichtigen zu betreten, dort Prüfungen und Besichtigungen vorzunehmen und in die geschäftlichen Unterlagen... Einsicht zu nehmen.",
+            "notes": "Der Auskunftspflichtige hat diese Maßnahmen zu dulden."
+        },
+        {
+            "entity_type": "Obligation",
+            "id": "GastG__§34_Abs3__1",
+            "source_law_id": "GastG",
+            "source_paragraph": "§34 Abs.3",
+            "description": "Der Betreiber, der eine vor Inkrafttreten des Gesetzes erteilte Erlaubnis nicht nachweisen kann oder unter die Übergangsvorschrift des §34 Abs.2 fällt, muss seinen Betrieb der zuständigen Behörde anzeigen.",
+            "obligation_type": "notify",
+            "actor_type": "restaurant_operator",
+            "receiving_authority": "Erlaubnisbehörde",
+            "frequency": "once",
+            "requires_physical_presence": false,
+            "digital_explicitly_excluded": false,
+            "digital_explicitly_allowed": false,
+            "penalty_if_violated": "Erlöschen der Erlaubnis nach §34 Abs.3 GastG",
+            "original_intent": "Sichert die Transparenz über bestehende Betriebe und ermöglicht die Überprüfung ihrer Rechtmäßigkeit.",
+            "verbatim_trigger": "hat seinen Betrieb der zuständigen Behörde anzuzeigen.",
+            "notes": "Die Anzeige muss innerhalb von sechs Monaten nach Inkrafttreten des Gesetzes erstattet werden."
+        }
+    ],
+    "authorities": [
+        {
+            "entity_type": "Authority",
+            "id": "Erlaubnisbehörde",
+            "full_name": "Erlaubnisbehörde (zuständige Behörde für die Erteilung von Gaststättenerlaubnissen)",
+            "level": "municipal",
+            "jurisdiction": "Germany",
+            "role_in_process": "Erteilung, Überwachung und Widerruf von Gaststättenerlaubnissen sowie Entgegennahme von Anzeigen und Nachweisen."
+        },
+        {
+            "entity_type": "Authority",
+            "id": "Industrie_und_Handelskammer",
+            "full_name": "Industrie- und Handelskammer",
+            "level": "state",
+            "jurisdiction": "Germany",
+            "role_in_process": "Ausstellung von Bescheinigungen über lebensmittelrechtliche Kenntnisse nach §4 Abs.1 Nr.4 GastG."
+        },
+        {
+            "entity_type": "Authority",
+            "id": "zuständige_Behörde",
+            "full_name": "Zuständige Behörde (für Überwachung und Auskunft)",
+            "level": "municipal",
+            "jurisdiction": "Germany",
+            "role_in_process": "Überwachung der Einhaltung des Gaststättengesetzes, Entgegennahme von Auskünften und Durchführung von Prüfungen."
+        },
+        {
+            "entity_type": "Authority",
+            "id": "Landesregierungen",
+            "full_name": "Landesregierungen",
+            "level": "state",
+            "jurisdiction": "Germany",
+            "role_in_process": "Erlass von Rechtsverordnungen zur Durchführung des Gaststättengesetzes, z.B. zu Mindestanforderungen an Räume oder Sperrzeiten."
+        }
+    ],
+    "process_steps": [
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_erlaubnisbeantragung",
+            "name": "Beantragung der Gaststättenerlaubnis",
+            "step_type": "form_submission",
+            "responsible_authority": "Erlaubnisbehörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": true
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_nachweis_lebensmittelkenntnisse",
+            "name": "Nachweis der lebensmittelrechtlichen Kenntnisse",
+            "step_type": "document_creation",
+            "responsible_authority": "Industrie_und_Handelskammer",
+            "estimated_time_hours": null,
+            "must_precede_opening": true
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_betriebsanzeige_uebergangsvorschrift",
+            "name": "Anzeige des Betriebs nach Übergangsvorschrift",
+            "step_type": "form_submission",
+            "responsible_authority": "Erlaubnisbehörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": false
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_anzeige_stellvertreterwechsel",
+            "name": "Anzeige des Stellvertreterwechsels",
+            "step_type": "form_submission",
+            "responsible_authority": "Erlaubnisbehörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": false
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_anzeige_weiterfuehrung_nach_tod",
+            "name": "Anzeige der Weiterführung nach Tod des Erlaubnisinhabers",
+            "step_type": "form_submission",
+            "responsible_authority": "Erlaubnisbehörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": false
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_behoerdenauskunft",
+            "name": "Erteilung von Auskünften an Behörden",
+            "step_type": "form_submission",
+            "responsible_authority": "zuständige_Behörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": false
+        },
+        {
+            "entity_type": "ProcessStep",
+            "id": "step_behoerdenzugang",
+            "name": "Gestattung des Behördenzugangs für Prüfungen",
+            "step_type": "in_person_visit",
+            "responsible_authority": "zuständige_Behörde",
+            "estimated_time_hours": null,
+            "must_precede_opening": false
+        }
+    ],
+    "relationships": [
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§2_Abs1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§2 Abs.1 GastG legt fest, dass eine Erlaubnis für den Betrieb eines Gaststättengewerbes erforderlich ist."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§3_Abs1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§3 Abs.1 GastG regelt den Inhalt der Erlaubnis und die Bezeichnung der Betriebsart."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§4_Abs1_Nr4__1",
+            "to_entity_type": "obligation",
+            "evidence": "§4 Abs.1 Nr.4 GastG verlangt den Nachweis lebensmittelrechtlicher Kenntnisse."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§4_Abs2__1",
+            "to_entity_type": "obligation",
+            "evidence": "§4 Abs.2 GastG verlangt die Anzeige einer neuen vertretungsberechtigten Person."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§5_Abs1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§5 Abs.1 GastG ermöglicht die Erteilung von Auflagen an Gewerbetreibende."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§6_Satz1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§6 Satz 1 GastG verpflichtet zur Verabreichung alkoholfreier Getränke."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§6_Satz2__1",
+            "to_entity_type": "obligation",
+            "evidence": "§6 Satz 2 GastG regelt die Preisgestaltung für alkoholfreie Getränke."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§8__1",
+            "to_entity_type": "obligation",
+            "evidence": "§8 GastG regelt das Erlöschen der Erlaubnis bei Nichtaufnahme des Betriebs."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§9_Satz1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§9 Satz 1 GastG verlangt eine Stellvertretungserlaubnis."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§9_Satz3__1",
+            "to_entity_type": "obligation",
+            "evidence": "§9 Satz 3 GastG verlangt die Anzeige des Ausscheidens eines Stellvertreters."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§10_Satz3__1",
+            "to_entity_type": "obligation",
+            "evidence": "§10 Satz 3 GastG verlangt die Anzeige der Weiterführung des Betriebs nach dem Tod des Erlaubnisinhabers."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§10_Satz1_2__1",
+            "to_entity_type": "obligation",
+            "evidence": "§10 Satz 1 und 2 GastG verlangt den Nachweis lebensmittelrechtlicher Kenntnisse nach dem Tod des Erlaubnisinhabers."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§22_Abs1__1",
+            "to_entity_type": "obligation",
+            "evidence": "§22 Abs.1 GastG verpflichtet zur Erteilung von Auskünften an Behörden."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§22_Abs2__1",
+            "to_entity_type": "obligation",
+            "evidence": "§22 Abs.2 GastG verpflichtet zur Duldung von Prüfungen und Einsichtnahme in Unterlagen."
+        },
+        {
+            "relationship_type": "CREATES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "GastG__§34_Abs3__1",
+            "to_entity_type": "obligation",
+            "evidence": "§34 Abs.3 GastG verlangt die Anzeige des Betriebs nach Übergangsvorschriften."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§2_Abs1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde ist für die Erteilung und Überwachung der Erlaubnis nach §2 Abs.1 GastG zuständig."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§4_Abs1_Nr4__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde prüft den Nachweis nach §4 Abs.1 Nr.4 GastG."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§4_Abs2__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde nimmt Anzeigen nach §4 Abs.2 GastG entgegen."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§5_Abs1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde erteilt Auflagen nach §5 Abs.1 GastG."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§9_Satz1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde erteilt die Stellvertretungserlaubnis nach §9 Satz 1 GastG."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§9_Satz3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde nimmt Anzeigen nach §9 Satz 3 GastG entgegen."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§10_Satz3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde nimmt Anzeigen nach §10 Satz 3 GastG entgegen."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§22_Abs1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "zuständige_Behörde",
+            "to_entity_type": "authority",
+            "evidence": "Die zuständige Behörde nimmt Auskünfte nach §22 Abs.1 GastG entgegen."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§22_Abs2__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "zuständige_Behörde",
+            "to_entity_type": "authority",
+            "evidence": "Die zuständige Behörde führt Prüfungen nach §22 Abs.2 GastG durch."
+        },
+        {
+            "relationship_type": "ENFORCED_BY",
+            "from_entity_id": "GastG__§34_Abs3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "Erlaubnisbehörde",
+            "to_entity_type": "authority",
+            "evidence": "Die Erlaubnisbehörde nimmt Anzeigen nach §34 Abs.3 GastG entgegen."
+        },
+        {
+            "relationship_type": "REFERENCES",
+            "from_entity_id": "GastG__§4_Abs1_Nr4__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "EC_852_2004",
+            "to_entity_type": "law",
+            "evidence": "§4 Abs.1 Nr.4 GastG verweist auf lebensmittelrechtliche Kenntnisse, die in der Verordnung (EG) Nr. 852/2004 geregelt sind."
+        },
+        {
+            "relationship_type": "REFERENCES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "BImSchG",
+            "to_entity_type": "law",
+            "evidence": "§4 Abs.1 Nr.3 und §5 Abs.1 Nr.3 GastG verweisen auf das Bundes-Immissionsschutzgesetz."
+        },
+        {
+            "relationship_type": "REFERENCES",
+            "from_entity_id": "GastG",
+            "from_entity_type": "law",
+            "to_entity_id": "JuSchG",
+            "to_entity_type": "law",
+            "evidence": "§4 Abs.1 Nr.1 GastG verweist auf den Jugendschutz, der im Jugendarbeitsschutzgesetz geregelt ist."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§4_Abs1_Nr4__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_erlaubnisbeantragung",
+            "to_entity_type": "process_step",
+            "evidence": "Der Nachweis nach §4 Abs.1 Nr.4 GastG ist Teil der Erlaubnisbeantragung."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§2_Abs1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_erlaubnisbeantragung",
+            "to_entity_type": "process_step",
+            "evidence": "Die Beantragung der Erlaubnis nach §2 Abs.1 GastG ist ein zentraler Schritt im Eröffnungsprozess."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§34_Abs3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_betriebsanzeige_uebergangsvorschrift",
+            "to_entity_type": "process_step",
+            "evidence": "Die Anzeige nach §34 Abs.3 GastG ist ein Prozessschritt für bestehende Betriebe."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§9_Satz3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_anzeige_stellvertreterwechsel",
+            "to_entity_type": "process_step",
+            "evidence": "Die Anzeige nach §9 Satz 3 GastG ist ein Prozessschritt bei einem Stellvertreterwechsel."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§10_Satz3__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_anzeige_weiterfuehrung_nach_tod",
+            "to_entity_type": "process_step",
+            "evidence": "Die Anzeige nach §10 Satz 3 GastG ist ein Prozessschritt bei der Weiterführung nach dem Tod des Erlaubnisinhabers."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§22_Abs1__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_behoerdenauskunft",
+            "to_entity_type": "process_step",
+            "evidence": "Die Auskunftserteilung nach §22 Abs.1 GastG ist ein Prozessschritt im Rahmen der behördlichen Überwachung."
+        },
+        {
+            "relationship_type": "REQUIRED_IN",
+            "from_entity_id": "GastG__§22_Abs2__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "step_behoerdenzugang",
+            "to_entity_type": "process_step",
+            "evidence": "Die Duldung von Prüfungen nach §22 Abs.2 GastG ist ein Prozessschritt im Rahmen der behördlichen Überwachung."
+        },
+        {
+            "relationship_type": "REDUNDANT_WITH",
+            "from_entity_id": "GastG__§4_Abs1_Nr4__1",
+            "from_entity_type": "obligation",
+            "to_entity_id": "GastG__§10_Satz1_2__1",
+            "to_entity_type": "obligation",
+            "evidence": "Beide Verpflichtungen verlangen den Nachweis lebensmittelrechtlicher Kenntnisse nach §4 Abs.1 Nr.4 GastG, einmal für den Antragsteller und einmal für die Weiterführenden nach dem Tod des Erlaubnisinhabers."
+        }
+    ],
+    "extraction_notes": "1. Die Extraktion konzentriert sich auf operative Anforderungen, die direkt an den Betreiber gerichtet sind. Definitorische oder beschreibende Abschnitte (z.B. §1 GastG) wurden nicht als Verpflichtungen extrahiert.\n2. §4 Abs.1 Nr.2a GastG (Barrierefreiheit) wurde nicht als Verpflichtung extrahiert, da es sich um eine Voraussetzung für die Erteilung der Erlaubnis handelt, die primär baurechtlich relevant ist.\n3. Die in §30 GastG genannte Zuständigkeit der Landesregierungen wurde als Authority erfasst, da sie für die Umsetzung des Gesetzes relevant ist.\n4. Die Verweise auf EU-Recht (z.B. Verordnung (EG) Nr. 852/2004) wurden als externe Referenzen erfasst, auch wenn der Text nicht im Korpus enthalten ist."
+}

@@ -1,0 +1,6 @@
+neo4j
+llama-cloud
+loguru
+python-dotenv
+pydantic-ai[mistral]
+pydantic-ai-slim[mistral]
